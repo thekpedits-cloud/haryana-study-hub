@@ -1,0 +1,9 @@
+{
+  "name": "haryana-study-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@upstash/blob": "^1.0.0"
+  }
+}
